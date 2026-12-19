@@ -1,5 +1,4 @@
 Liftoff®: FPV Drone Racing	2018-09-13
-仙剑奇侠传三	2021-04-15
 绯雪千夜 Remaster	2024-10-04
 学生骑士团	2025-03-28
 OFF	2025-08-15
@@ -8,9 +7,8 @@ OFF	2025-08-15
 Loot Draggin'	2026-03-30
 这是我的明末	2026-09-29
 赤旗：解放战争	2026-12-07
-别碰我的秘密！	2026-12-11
+红楼梦：林黛玉与北静王	2026-12-17
 RAIDEN FIGHTERS REMIX COLLECTION	2026-12-24
-There's Something Wrong with the Hero's Choices	2026-12-31
 风色幻想SP Memory Awakens	2027-01-11
 同级生2 Remake	2027-01-27
 Fate/EXTRA Record	2027-01-28
@@ -44,6 +42,7 @@ Muv-Luv: Tactics 迦梨陀娑的噩梦	2027-12-31
 妖怪克星 纳比之介	2027-12-31
 封神演义 逆命承天	2027-12-31
 Hidden Folks 2	2027-12-31
+There's Something Wrong with the Hero's Choices	2027-12-31
 吾之半身乃纯白恶魔	2027-12-31
 聊斋恋：婴宁	2027-12-31
 伴星日记	2027-12-31
